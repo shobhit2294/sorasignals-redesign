@@ -5,12 +5,12 @@ An original, responsive landing page for the SoraSignals hiring assignment, with
 ## Project structure
 
 ```text
-frontend/                  Landing page, styles, browser interactions, shared sample data
+frontend/                  Landing page, styles, browser interactions, API client
   assets/                  Original SVG brand mark
-  shared/                  Sample opportunities consumed by the frontend and backend
 backend/                   Node.js HTTP API and local static-file server
   src/server.js            HTTP server and secure static-file handling
   src/routes.js            Health, summary, opportunities, detail, and demo-alert routes
+shared/opportunities.js    Sample routes and fee model shared by both layers
 scripts/build-site.mjs     Copies the browser app into the static Site output
 site/                      Site hosting manifest and generated dist/ output
 docs/implementation-plan.md Requirement breakdown and integration notes
@@ -51,3 +51,4 @@ The output is written to `site/dist/` for static hosting. The assignment website
 The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, detail context, order-book depth, a fee calculator, networks, watchlists, demo alert preferences, themes, pricing, referrals/community, learning resources, and FAQ. Sample values are identified as illustrative throughout.
 
 The public-site review is delivered in `output/pdf/SoraSignals_Website_Review.pdf`; its editable source is `docs/website-review.md`.
+
