@@ -29,6 +29,7 @@ function makeSampleRoute({ id, coin, name, buyVenue, sellVenue, buy, targetNetPc
 // Synthetic values let the UI show how filtering and fee math work. They are not market quotes.
 export const SAMPLE_OPPORTUNITIES = [
   makeSampleRoute({ id: "sol", coin: "SOL", name: "Solana", buyVenue: "KuCoin", sellVenue: "Raydium", buy: 107.82, targetNetPct: 0.62, depth: 48200, route: "cex-dex", network: "Solana", color: "#6373d2", bg: "#eef0ff", updated: "12 sec" }),
+  makeSampleRoute({ id: "sol-alt", coin: "SOL", name: "Solana", buyVenue: "Binance", sellVenue: "Orca", buy: 108.05, targetNetPct: 0.44, depth: 31500, route: "cex-dex", network: "Solana", color: "#6373d2", bg: "#eef0ff", updated: "sample" }),
   makeSampleRoute({ id: "eth", coin: "ETH", name: "Ethereum", buyVenue: "OKX", sellVenue: "Uniswap", buy: 2517.71, targetNetPct: 0.39, depth: 125600, route: "cex-dex", network: "Ethereum", color: "#6c76ab", bg: "#edf0fa", updated: "18 sec" }),
   makeSampleRoute({ id: "xrp", coin: "XRP", name: "XRP", buyVenue: "PancakeSwap", sellVenue: "Gate.io", buy: 1.4507, targetNetPct: 0.47, depth: 36700, route: "dex-cex", network: "BNB Chain", color: "#49616a", bg: "#eaf0f1", updated: "22 sec" }),
   makeSampleRoute({ id: "bnb", coin: "BNB", name: "BNB", buyVenue: "KuCoin", sellVenue: "PancakeSwap", buy: 710.65, targetNetPct: 0.71, depth: 68300, route: "cex-dex", network: "BNB Chain", color: "#b4872b", bg: "#faf3df", updated: "31 sec" }),
@@ -36,4 +37,5 @@ export const SAMPLE_OPPORTUNITIES = [
 ];
 
 export const DATA_NOTICE = "Illustrative sample data. Not live prices, executable quotes, or a promise of profit.";
+
 
