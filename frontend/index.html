@@ -143,6 +143,12 @@
                   <option value="coin">Coin name</option>
                 </select>
               </label>
+              <label class="sort-control region-control">Route preview
+                <select id="region-filter" aria-label="Filter routes flagged unavailable in the sample region preview">
+                  <option value="all">All sample routes</option>
+                  <option value="available">Hide flagged examples</option>
+                </select>
+              </label>
             </div>
             <div class="table-wrap">
               <table class="opportunity-table">
@@ -153,7 +159,7 @@
             </div>
             <div class="scanner-footer"><span><span class="sample-dot"></span> Sample values for demonstration only</span><button class="subtle-button" type="button" id="show-watchlist">Watchlist <span id="watch-count">0</span></button></div>
           </div>
-          <p class="scanner-footnote">These rows are illustrative and do not represent live prices, executable quotes, or a promise of profit.</p>
+          <p class="scanner-footnote">These rows are illustrative and do not represent live prices, executable quotes, or a promise of profit. The route preview uses synthetic availability flags and does not detect location or determine legal access.</p>
         </div>
       </section>
 
