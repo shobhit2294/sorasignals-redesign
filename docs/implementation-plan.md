@@ -24,7 +24,7 @@ The PDF also asks for public source code and a working deployed link. The email 
 
 ## 6. Cover the product workflow and responsive states
 
-**Done.** Search, route filters, sort order, local watchlist, light/dark theme, fee-size slider, Telegram/email/webhook preference previews, an interactive local SoraPilot chat preview with same-asset route comparison, mobile navigation, and FAQ disclosures are implemented. Interactive controls use labels and state attributes; reduced-motion preferences are respected. The chat uses only the synthetic dataset and does not call a model or live service.
+**Done.** Search, route filters, sort order, local watchlist, light/dark theme, fee-size slider, Telegram/email/webhook preference previews, an interactive local SoraPilot chat preview with same-asset route comparison, a synthetic route-availability filter, mobile navigation, and FAQ disclosures are implemented. Interactive controls use labels and state attributes; reduced-motion preferences are respected. These previews use only the synthetic dataset and do not call a model, infer location, or contact a live service.
 
 ## 7. Write the website review
 
@@ -36,7 +36,7 @@ The PDF also asks for public source code and a working deployed link. The email 
 
 ## 9. Recheck against the current official product pages
 
-**Done.** The official product pages now surface SoraPilot, 50-level order-book context, country-aware route checks, same-asset alternatives, and Telegram, email, and webhook alerts. The landing page includes an interactive SoraPilot-style preview, same-asset sample routes, and preference controls for the three alert channels. Those interactions use synthetic data only; they do not call an AI model, infer a visitor's region, reach an exchange, or send a notification.
+**Done.** The official product pages now surface SoraPilot, 50-level order-book context, country-aware route checks, same-asset alternatives, and Telegram, email, and webhook alerts. The landing page includes an interactive SoraPilot-style preview, same-asset sample routes, synthetic route-availability filtering, and preference controls for the three alert channels. Those interactions use synthetic data only; they do not call an AI model, infer a visitor's region, reach an exchange, or send a notification.
 
 The original assignment's public deliverables are present: the responsive redesign, a 1-3 page website review, public source repository, and public live link. The separate email submission still needs the applicant's own contact details and the assignment email address.
 
