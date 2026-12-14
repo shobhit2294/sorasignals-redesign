@@ -34,7 +34,7 @@ Open `http://127.0.0.1:3000`. For automatic server restarts while editing, run `
 - `GET /api/summary` — returns counts for the sample dataset.
 - `GET /api/opportunities?search=SOL&route=cex-dex&sort=spread` — filters and sorts sample opportunities.
 - `GET /api/opportunities/:id` — returns a sample opportunity and its illustrative fee assumptions.
-- `POST /api/alerts` — validates and temporarily holds a demo alert preference in server memory.
+- `POST /api/alerts` — validates and temporarily holds a demo alert threshold and Telegram, email, or webhook channel selection in server memory.
 
 Every response is demonstration data. The backend does not connect to exchange APIs, use credentials, place orders, or send notifications. The frontend uses its bundled sample data if the API is unavailable, which keeps the static landing page functional after deployment.
 
@@ -48,7 +48,8 @@ The output is written to `site/dist/` for static hosting. The assignment website
 
 ## Assignment coverage
 
-The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, detail context, order-book depth, a fee calculator, networks, watchlists, demo alert preferences, themes, pricing, referrals/community, learning resources, and FAQ. Sample values are identified as illustrative throughout.
+The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, same-asset route comparison through the SoraPilot demo, detail context, order-book depth, a fee calculator, networks, watchlists, Telegram/email/webhook alert preferences, themes, pricing, referrals/community, learning resources, and FAQ. Sample values and the local SoraPilot preview are identified as illustrative throughout.
 
 The public-site review is delivered in `output/pdf/SoraSignals_Website_Review.pdf`; its editable source is `docs/website-review.md`.
+
 
