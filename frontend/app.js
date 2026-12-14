@@ -8,6 +8,7 @@ const currency = new Intl.NumberFormat("en-US", { style: "currency", currency: "
 const rows = document.querySelector("#opportunity-rows");
 const searchInput = document.querySelector("#signal-search");
 const sortOrder = document.querySelector("#sort-order");
+const regionFilter = document.querySelector("#region-filter");
 const emptyState = document.querySelector("#empty-state");
 const watchCount = document.querySelector("#watch-count");
 const watchlistButton = document.querySelector("#show-watchlist");
@@ -75,7 +76,8 @@ function visibleSignals() {
     const matchesQuery = `${signal.coin} ${signal.name} ${signal.buyVenue} ${signal.sellVenue} ${signal.network}`.toLowerCase().includes(query);
     const matchesRoute = activeRoute === "all" || signal.route === activeRoute;
     const matchesWatchlist = !onlyWatchlist || watched.has(signal.id);
-    return matchesQuery && matchesRoute && matchesWatchlist;
+    const matchesRegionPreview = regionFilter.value !== "available" || !signal.regionLimitedSample;
+    return matchesQuery && matchesRoute && matchesWatchlist && matchesRegionPreview;
   });
   const sort = sortOrder.value;
   filtered.sort((a, b) => {
@@ -162,6 +164,7 @@ document.querySelectorAll("[data-filter]").forEach(button => {
 
 searchInput.addEventListener("input", () => queueSignalRefresh());
 sortOrder.addEventListener("change", () => queueSignalRefresh(0));
+regionFilter.addEventListener("change", renderSignals);
 rows.addEventListener("click", event => {
   const watchButton = event.target.closest("[data-watch]");
   if (watchButton) {
