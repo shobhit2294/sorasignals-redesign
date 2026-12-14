@@ -10,6 +10,8 @@ frontend/                  Landing page, styles, browser interactions, API clien
 backend/                   Node.js HTTP API and local static-file server
   src/server.js            HTTP server and secure static-file handling
   src/routes.js            Health, summary, opportunities, detail, and demo-alert routes
+api/[...path].js           Vercel serverless entry point for the same API routes
+vercel.json                Vercel build and static-output settings
 shared/opportunities.js    Sample routes and fee model shared by both layers
 scripts/build-site.mjs     Copies the browser app into the static Site output
 site/                      Site hosting manifest and generated dist/ output
@@ -33,11 +35,11 @@ Open `http://127.0.0.1:3000`. For automatic server restarts while editing, run `
 
 ## API
 
-- `GET /api/health` â€” confirms the demo API is available.
-- `GET /api/summary` â€” returns counts for the sample dataset.
-- `GET /api/opportunities?search=SOL&route=cex-dex&sort=spread` â€” filters and sorts sample opportunities.
-- `GET /api/opportunities/:id` â€” returns a sample opportunity and its illustrative fee assumptions.
-- `POST /api/alerts` â€” validates and temporarily holds a demo alert threshold and Telegram, email, or webhook channel selection in server memory.
+- `GET /api/health` — confirms the demo API is available.
+- `GET /api/summary` — returns counts for the sample dataset.
+- `GET /api/opportunities?search=SOL&route=cex-dex&sort=spread` — filters and sorts sample opportunities.
+- `GET /api/opportunities/:id` — returns a sample opportunity and its illustrative fee assumptions.
+- `POST /api/alerts` — validates and temporarily holds a demo alert threshold and Telegram, email, or webhook channel selection in server memory.
 
 Every response is demonstration data. The backend does not connect to exchange APIs, use credentials, place orders, or send notifications. The frontend uses its bundled sample data if the API is unavailable, which keeps the static landing page functional after deployment.
 
@@ -47,7 +49,11 @@ Every response is demonstration data. The backend does not connect to exchange A
 npm run build:site
 ```
 
-The output is written to `site/dist/` for static hosting. The assignment website is the frontend; the local sample API is included to show a clear frontend/backend structure and can be hosted separately if a live API is needed later.
+The output is written to `site/dist/` for static hosting.
+
+## Deploy to Vercel
+
+The root `vercel.json` runs this build and serves `site/dist/`. The `api/[...path].js` function sends `/api/*` requests to the same handlers used by the local Node server, so the sample scanner API is available on Vercel too. The API uses illustrative data, and demo alert preferences are held in temporary function memory rather than a database; the browser can keep a local fallback when the API is unavailable.
 
 ## Assignment coverage
 
@@ -66,5 +72,4 @@ npm run build:review-pdf
 - Live landing-page preview: [SoraSignals redesign](https://sorasignals-signal-landing-shobhit.shobhit-mish-2146.chatgpt.site)
 - Public source repository: [shobhit2294/sorasignals-redesign](https://github.com/shobhit2294/sorasignals-redesign)
 - Product explainer and website review: [three-page PDF](https://github.com/shobhit2294/sorasignals-redesign/blob/main/output/pdf/SoraSignals_Website_Review.pdf)
-
 

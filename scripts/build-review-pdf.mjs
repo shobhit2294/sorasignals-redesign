@@ -421,4 +421,3 @@ if (previewDir) {
 }
 
 process.stdout.write(`Created ${outputPath} (${pdfBuffer.length} bytes, ${pages.length} pages)\n`);
-

@@ -44,4 +44,3 @@ This demo does not connect to live exchange feeds, call an AI model, send Telegr
 ## Possible next step
 
 A later version could connect a trusted market-data source, keep historical observations in a database, and deliver notifications through a secure service. Order execution would be a separate feature with its own user permission and security work.
-

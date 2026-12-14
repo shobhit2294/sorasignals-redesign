@@ -35,6 +35,35 @@ function filterOpportunities(url) {
 }
 
 async function readJsonBody(request, limit = 8_192) {
+  // Vercel exposes JSON bodies as request.body; the local Node server streams them.
+  if (request.body !== undefined && request.body !== null) {
+    const body = request.body;
+    if (Buffer.isBuffer(body)) {
+      if (body.length > limit) {
+        throw Object.assign(new Error("Request body is too large"), { statusCode: 413 });
+      }
+      try {
+        return JSON.parse(body.toString("utf8"));
+      } catch {
+        throw Object.assign(new Error("Request body must be valid JSON"), { statusCode: 400 });
+      }
+    }
+    if (typeof body === "string") {
+      if (Buffer.byteLength(body, "utf8") > limit) {
+        throw Object.assign(new Error("Request body is too large"), { statusCode: 413 });
+      }
+      try {
+        return JSON.parse(body);
+      } catch {
+        throw Object.assign(new Error("Request body must be valid JSON"), { statusCode: 400 });
+      }
+    }
+    if (Buffer.byteLength(JSON.stringify(body), "utf8") > limit) {
+      throw Object.assign(new Error("Request body is too large"), { statusCode: 413 });
+    }
+    return body;
+  }
+
   const chunks = [];
   let size = 0;
   for await (const chunk of request) {
@@ -130,5 +159,4 @@ export async function handleApi(request, response, url) {
 export function methodNotAllowed(response) {
   sendJson(response, 405, { error: "Method not allowed." });
 }
-
 

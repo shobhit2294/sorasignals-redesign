@@ -23,7 +23,7 @@ The main idea is useful: compare the same coin in two places, check the costs, t
 - **Execution claims conflict.** The FAQ says users trade themselves, while a Pro-plan description mentions automated execution. The product should explain clearly whether any orders are ever placed for users.
 - **Venue counts differ.** The FAQ describes more than 20 CEXs and 10+ DEXs; another page mentions 19+ venues. A single dated source of truth would help.
 - **Live and sample data can be hard to tell apart.** Examples need clear labels, source information, and timestamps so readers know whether numbers are current.
-- **Some wording is technical.** New visitors may understand the product faster if it first explains â€œbuy here, sell there, then subtract costs.â€
+- **Some wording is technical.** New visitors may understand the product faster if it first explains “buy here, sell there, then subtract costs.”
 - **Some first-use details remain unverified.** Signup, logged-in screens, mobile layout, and load speed need an interactive check before calling them good or bad.
 
 ## Top five improvements, ranked
@@ -37,4 +37,3 @@ The main idea is useful: compare the same coin in two places, check the costs, t
 ## Evidence notes
 
 Public claims and prices can change; verify them again before submission. Sources reviewed: [homepage/FAQ](https://sorasignals.com/), [pricing](https://sorasignals.com/pricing/), [product pages](https://sorasignals.com/proofs), [scanning guide](https://sorasignals.com/blog/how-to-scan-for-crypto-arbitrage-opportunities/), and [risk guide](https://sorasignals.com/blog/crypto-arbitrage-risks/).
-
