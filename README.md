@@ -49,7 +49,7 @@ The output is written to `site/dist/` for static hosting. The assignment website
 
 ## Assignment coverage
 
-The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, a clearly synthetic route-availability preview, same-asset route comparison through the SoraPilot demo, detail context, order-book depth, a fee calculator, networks, watchlists, Telegram/email/webhook alert preferences, themes, pricing, referrals/community, learning resources, and FAQ. Sample values and the local SoraPilot preview are identified as illustrative throughout. See `docs/requirement-audit.md` for a requirement-by-requirement map and limitations.
+The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, a clearly synthetic route-availability preview, same-asset route comparison through the SoraPilot demo, detail context, order-book depth, a fee calculator, networks, watchlists, Telegram/email/webhook alert preferences, themes, pricing, a community-chat illustration, referrals/rewards, learning resources, and FAQ. Sample values and the local SoraPilot preview are identified as illustrative throughout. See `docs/requirement-audit.md` for a requirement-by-requirement map and limitations.
 
 The public-site review is delivered in `output/pdf/SoraSignals_Website_Review.pdf`; its editable source is `docs/website-review.md`.
 
