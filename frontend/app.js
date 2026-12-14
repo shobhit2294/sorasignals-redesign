@@ -231,20 +231,105 @@ function updateCalculator() {
 
 slider.addEventListener("input", updateCalculator);
 
+const pilotForm = document.querySelector("#pilot-form");
+const pilotInput = document.querySelector("#pilot-input");
+const pilotTranscript = document.querySelector("#pilot-transcript");
+
+function pilotAnswer(question) {
+  const query = question.toLowerCase();
+  if (query.includes("fee")) {
+    return {
+      summary: "Each sample estimate subtracts 0.20% buy and sell taker fees, a $1.55 withdrawal and network allowance, and 0.15% slippage. Real costs vary by venue, account, network, and market conditions.",
+      routes: []
+    };
+  }
+
+  let matches = [...SAMPLE_OPPORTUNITIES];
+  if (/sol|same.asset|alternative route/.test(query)) matches = matches.filter(route => route.coin === "SOL");
+  else if (/dex to cex/.test(query)) matches = matches.filter(route => route.route === "dex-cex");
+  else if (/cex to dex|cex.*dex/.test(query)) matches = matches.filter(route => route.route === "cex-dex");
+  else if (/cex to cex/.test(query)) matches = matches.filter(route => route.route === "cex-cex");
+  else {
+    const coin = matches.find(route => query.includes(route.coin.toLowerCase()));
+    if (coin) matches = matches.filter(route => route.coin === coin.coin);
+  }
+  matches.sort((a, b) => b.spread - a.spread);
+  return {
+    summary: matches.length
+      ? "Here are the best matching sample routes by estimated net spread. Compare the route and depth before relying on any estimate."
+      : "There are no matching sample routes. Try SOL, CEX to DEX, or ask about the fee assumptions.",
+    routes: matches.slice(0, 3)
+  };
+}
+
+function appendPilotAnswer(question) {
+  const userMessage = document.createElement("div");
+  userMessage.className = "pilot-message pilot-user";
+  userMessage.textContent = question;
+  pilotTranscript.append(userMessage);
+
+  const answer = pilotAnswer(question);
+  const assistantMessage = document.createElement("div");
+  assistantMessage.className = "pilot-message pilot-assistant";
+  const summary = document.createElement("span");
+  summary.textContent = answer.summary;
+  assistantMessage.append(summary);
+
+  if (answer.routes.length) {
+    const routeList = document.createElement("div");
+    routeList.className = "pilot-route-list";
+    for (const route of answer.routes) {
+      const row = document.createElement("div");
+      row.className = "pilot-route-row";
+      const title = document.createElement("strong");
+      title.textContent = `${route.coin}/USDT · ${route.buyVenue} to ${route.sellVenue}`;
+      const details = document.createElement("span");
+      details.textContent = `+${route.spread.toFixed(2)}% sample net · ${formatter.format(route.depth)} sample depth · ${route.network}`;
+      row.append(title, details);
+      routeList.append(row);
+    }
+    assistantMessage.append(routeList);
+  }
+  pilotTranscript.append(assistantMessage);
+  pilotTranscript.scrollTop = pilotTranscript.scrollHeight;
+}
+
+pilotForm.addEventListener("submit", event => {
+  event.preventDefault();
+  const question = pilotInput.value.trim();
+  if (!question) return;
+  appendPilotAnswer(question);
+  pilotInput.value = "";
+});
+
+document.querySelectorAll("[data-pilot-prompt]").forEach(button => {
+  button.addEventListener("click", () => {
+    pilotInput.value = button.dataset.pilotPrompt;
+    pilotForm.requestSubmit();
+  });
+});
+
 function openAlerts() {
   alertDialog.showModal();
 }
 document.querySelector("#open-alerts").addEventListener("click", openAlerts);
 document.querySelector("#open-alerts-2").addEventListener("click", openAlerts);
 document.querySelector("#save-alert").addEventListener("click", async () => {
+  const channels = ["telegram", "email", "webhook"].filter(channel => document.querySelector(`#alert-${channel}`).checked);
+  if (!channels.length) {
+    document.querySelector("#alert-status").textContent = "Choose at least one sample channel.";
+    return;
+  }
   const settings = {
     threshold: document.querySelector("#alert-threshold").value,
-    telegram: document.querySelector("#alert-telegram").checked
+    channels,
+    telegram: channels.includes("telegram")
   };
   const result = await saveDemoAlert(settings);
+  const channelText = channels.join(", ");
   const message = result.mode === "temporary-memory"
-    ? `The sample API accepted a ${settings.threshold}% preference. It is temporary; no alert is sent.`
-    : `Saved locally for this demo at ${settings.threshold}% net spread. No alert is sent.`;
+    ? `Sample API stored ${channelText} at ${settings.threshold}%. Nothing is delivered.`
+    : `Saved ${channelText} locally at ${settings.threshold}% net spread. Nothing is delivered.`;
   document.querySelector("#alert-status").textContent = message;
   showToast(result.mode === "temporary-memory" ? "Sample preference accepted by the local API." : "Sample preference saved in this browser.");
 });
@@ -280,3 +365,4 @@ updateCalculator();
 updateWatchButtons();
 renderSignals();
 refreshSignals();
+
