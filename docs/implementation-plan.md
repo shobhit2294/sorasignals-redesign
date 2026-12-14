@@ -32,4 +32,5 @@ The PDF also asks for public source code and a working deployed link. The email 
 
 ## 8. Package for hosting and source review
 
-**Prepared.** `npm run build:site` assembles the frontend in `site/dist/`, with the Site hosting manifest in `site/.openai/hosting.json`. The repository target supplied by the user is public and initially contained only its title README; the complete source structure is ready to integrate there.
+**Done.** `npm run build:site` assembles the frontend and shared browser-safe data in `site/dist/`, with the Site hosting manifest in `site/.openai/hosting.json`. The public repository target supplied by the user is the source delivery location for the complete structure, implementation plan, and review PDF.
+
