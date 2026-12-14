@@ -6,7 +6,7 @@ import { handleApi, methodNotAllowed } from "./routes.js";
 
 const projectRoot = resolve(fileURLToPath(new URL("../../", import.meta.url)));
 const frontendRoot = resolve(projectRoot, "frontend");
-const sharedRoot = resolve(frontendRoot, "shared");
+const sharedRoot = resolve(projectRoot, "shared");
 const port = Number(process.env.PORT || 3000);
 const host = process.env.HOST || "127.0.0.1";
 
@@ -90,3 +90,4 @@ server.listen(port, host, () => {
   process.stdout.write(`SoraSignals demo server listening at http://${host}:${port}\n`);
   process.stdout.write("Sample data only. This server does not connect to exchanges or send alerts.\n");
 });
+
