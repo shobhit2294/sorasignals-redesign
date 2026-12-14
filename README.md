@@ -15,8 +15,10 @@ scripts/build-site.mjs     Copies the browser app into the static Site output
 site/                      Site hosting manifest and generated dist/ output
 docs/implementation-plan.md Requirement breakdown and integration notes
 docs/requirement-audit.md   Assignment checklist with demo boundaries
+docs/project-explainer.md  Plain-language product guide and HLD notes
 docs/website-review.md     Editable source for the website review
-output/pdf/                Assignment review PDF
+output/pdf/                Plain-language explainer and website review PDF
+scripts/build-review-pdf.mjs Build the explainer and review PDF
 ```
 
 ## Run locally
@@ -51,12 +53,18 @@ The output is written to `site/dist/` for static hosting. The assignment website
 
 The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, a clearly synthetic route-availability preview, same-asset route comparison through the SoraPilot demo, detail context, order-book depth, a fee calculator, networks, watchlists, Telegram/email/webhook alert preferences, themes, pricing, a community-chat illustration, referrals/rewards, learning resources, and FAQ. Sample values and the local SoraPilot preview are identified as illustrative throughout. See `docs/requirement-audit.md` for a requirement-by-requirement map and limitations.
 
-The public-site review is delivered in `output/pdf/SoraSignals_Website_Review.pdf`; its editable source is `docs/website-review.md`.
+The three-page PDF includes a beginner-friendly product explanation, opportunity flow, high-level design diagram for this demo, and the public-site review. Its editable sources are `docs/project-explainer.md` and `docs/website-review.md`.
+
+Rebuild the PDF with:
+
+```bash
+npm run build:review-pdf
+```
 
 ## Public submission links
 
 - Live landing-page preview: [SoraSignals redesign](https://sorasignals-signal-landing-shobhit.shobhit-mish-2146.chatgpt.site)
 - Public source repository: [shobhit2294/sorasignals-redesign](https://github.com/shobhit2294/sorasignals-redesign)
-- Website review: [two-page PDF](https://github.com/shobhit2294/sorasignals-redesign/blob/main/output/pdf/SoraSignals_Website_Review.pdf)
+- Product explainer and website review: [three-page PDF](https://github.com/shobhit2294/sorasignals-redesign/blob/main/output/pdf/SoraSignals_Website_Review.pdf)
 
 

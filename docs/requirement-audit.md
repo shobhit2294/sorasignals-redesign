@@ -22,7 +22,7 @@ This checklist separates the assignment PDF's deliverables from the user's reque
 | Review as a new user and cover first impression, UI, UX/navigation, signup clarity, mobile, content/trust, and performance | `docs/website-review.md` records public-page observations and clearly marks signup, mobile behavior, and performance as unverified where an interactive session was unavailable. |
 | Include Pros, Cons, and Improvements | The review has separate Pros and Cons sections and translates the findings into ranked improvements. |
 | Rank the top five changes with reasons | â€œTop five improvements, rankedâ€ gives five actions in priority order and explains why each matters. |
-| Keep the report to 1â€“3 pages and provide it as PDF or Google Doc | `output/pdf/SoraSignals_Website_Review.pdf` is the two-page PDF; `docs/website-review.md` is its editable source. |
+| Keep the report to 1â€“3 pages and provide it as PDF or Google Doc | `output/pdf/SoraSignals_Website_Review.pdf` is a three-page PDF with a plain-language explainer, a user-flow diagram, a high-level design diagram for this assignment demo, and the requested public-site review. Editable sources are `docs/project-explainer.md` and `docs/website-review.md`. |
 
 ## Demo boundary and remaining submission detail
 
