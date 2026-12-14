@@ -1,4 +1,4 @@
-import { FEE_MODEL, SAMPLE_OPPORTUNITIES } from "../../frontend/shared/opportunities.js";
+import { FEE_MODEL, SAMPLE_OPPORTUNITIES } from "../../shared/opportunities.js";
 
 const demoAlerts = new Map();
 let alertSequence = 0;
@@ -121,3 +121,4 @@ export async function handleApi(request, response, url) {
 export function methodNotAllowed(response) {
   sendJson(response, 405, { error: "Method not allowed." });
 }
+
