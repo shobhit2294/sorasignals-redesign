@@ -14,6 +14,7 @@ shared/opportunities.js    Sample routes and fee model shared by both layers
 scripts/build-site.mjs     Copies the browser app into the static Site output
 site/                      Site hosting manifest and generated dist/ output
 docs/implementation-plan.md Requirement breakdown and integration notes
+docs/requirement-audit.md   Assignment checklist with demo boundaries
 docs/website-review.md     Editable source for the website review
 output/pdf/                Assignment review PDF
 ```
@@ -30,11 +31,11 @@ Open `http://127.0.0.1:3000`. For automatic server restarts while editing, run `
 
 ## API
 
-- `GET /api/health` — confirms the demo API is available.
-- `GET /api/summary` — returns counts for the sample dataset.
-- `GET /api/opportunities?search=SOL&route=cex-dex&sort=spread` — filters and sorts sample opportunities.
-- `GET /api/opportunities/:id` — returns a sample opportunity and its illustrative fee assumptions.
-- `POST /api/alerts` — validates and temporarily holds a demo alert threshold and Telegram, email, or webhook channel selection in server memory.
+- `GET /api/health` â€” confirms the demo API is available.
+- `GET /api/summary` â€” returns counts for the sample dataset.
+- `GET /api/opportunities?search=SOL&route=cex-dex&sort=spread` â€” filters and sorts sample opportunities.
+- `GET /api/opportunities/:id` â€” returns a sample opportunity and its illustrative fee assumptions.
+- `POST /api/alerts` â€” validates and temporarily holds a demo alert threshold and Telegram, email, or webhook channel selection in server memory.
 
 Every response is demonstration data. The backend does not connect to exchange APIs, use credentials, place orders, or send notifications. The frontend uses its bundled sample data if the API is unavailable, which keeps the static landing page functional after deployment.
 
@@ -48,7 +49,7 @@ The output is written to `site/dist/` for static hosting. The assignment website
 
 ## Assignment coverage
 
-The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, a clearly synthetic route-availability preview, same-asset route comparison through the SoraPilot demo, detail context, order-book depth, a fee calculator, networks, watchlists, Telegram/email/webhook alert preferences, themes, pricing, referrals/community, learning resources, and FAQ. Sample values and the local SoraPilot preview are identified as illustrative throughout.
+The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, a clearly synthetic route-availability preview, same-asset route comparison through the SoraPilot demo, detail context, order-book depth, a fee calculator, networks, watchlists, Telegram/email/webhook alert preferences, themes, pricing, referrals/community, learning resources, and FAQ. Sample values and the local SoraPilot preview are identified as illustrative throughout. See `docs/requirement-audit.md` for a requirement-by-requirement map and limitations.
 
 The public-site review is delivered in `output/pdf/SoraSignals_Website_Review.pdf`; its editable source is `docs/website-review.md`.
 
