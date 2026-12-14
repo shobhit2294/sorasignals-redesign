@@ -1,0 +1,14 @@
+{
+  "name": "sorasignals-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "build:site": "node scripts/build-site.mjs"
+  }
+}

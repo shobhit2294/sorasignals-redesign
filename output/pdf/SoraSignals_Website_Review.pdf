@@ -1,0 +1,145 @@
+%PDF-1.4
+% ASCII document
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6274 >>
+stream
+0.160 0.510 0.310 rg 52 768 30 4 re f
+0.320 0.470 0.370 rg BT /F2 8.5 Tf 1 0 0 1 52.00 754.00 Tm (SORASIGNALS  /  WEBSITE REVIEW) Tj ET
+0.100 0.220 0.150 rg BT /F2 23 Tf 1 0 0 1 52.00 744.00 Tm (SoraSignals website review) Tj ET
+0.380 0.450 0.400 rg BT /F1 9.5 Tf 1 0 0 1 52.00 720.00 Tm (Reviewed 14 December 2026  |  Public marketing, pricing, and educational pages) Tj ET
+0.830 0.880 0.840 RG 0.7 w 52.00 698.00 m 560.00 698.00 l S
+0.160 0.480 0.290 rg BT /F2 13.4 Tf 1 0 0 1 52.00 678.00 Tm (Scope and method) Tj ET
+0.880 0.910 0.880 RG 0.5 w 52.00 667.00 m 560.00 667.00 l S
+0.180 0.250 0.200 rg BT /F1 9.7 Tf 1 0 0 1 52.00 654.00 Tm (The review is based on the publicly available text views of the SoraSignals homepage, pricing content, product) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.7 Tf 1 0 0 1 52.00 640.80 Tm (pages, and the SoraSignals guides on scanning for arbitrage and arbitrage risks. This environment did not provide) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.7 Tf 1 0 0 1 52.00 627.60 Tm (an interactive browser session, so sign-up, logged-in opportunity filters, detail screens, mobile layout, and load) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.7 Tf 1 0 0 1 52.00 614.40 Tm (speed could not be exercised. Findings about those flows are recommendations to validate, not observed defects.) Tj ET
+0.160 0.480 0.290 rg BT /F2 13.4 Tf 1 0 0 1 52.00 595.20 Tm (Pros) Tj ET
+0.880 0.910 0.880 RG 0.5 w 52.00 584.20 m 560.00 584.20 l S
+0.260 0.610 0.380 rg 55 574.20 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 571.20 Tm (The product has a concrete differentiator. SoraSignals describes cross-venue CEX and DEX scanning with) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 558.50 Tm (order-book depth, fee-aware net estimates, a profitability calculator, and Telegram alerts. That is more) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 545.80 Tm (useful than presenting a price gap alone.) Tj ET
+0.260 0.610 0.380 rg 55 531.60 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 528.60 Tm (The custody explanation is reassuring. The public FAQ says the service does not need exchange API keys or) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 515.90 Tm (customer funds, and that users execute trades through their own accounts. The risk guide also explains that a) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 503.20 Tm (spread is not risk-free and discusses slippage, transfers, latency, and venue risk.) Tj ET
+0.260 0.610 0.380 rg 55 489.00 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 486.00 Tm (There is a useful learning layer. The arbitrage scanning guide explains venue choice, fees, depth, and alerts in a) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 473.30 Tm (practical sequence. Pricing content distinguishes Explorer, Starter, and Pro plans and lists different alert,) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 460.60 Tm (search, watchlist, and history allowances.) Tj ET
+0.260 0.610 0.380 rg 55 446.40 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 443.40 Tm (The pages show the math behind a route. Public examples include buy and sell venues, net spread, depth, and) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 430.70 Tm (deductions for trading and transfer costs. This helps readers understand what the tool is meant to evaluate.) Tj ET
+0.160 0.480 0.290 rg BT /F2 13.4 Tf 1 0 0 1 52.00 411.50 Tm (Cons) Tj ET
+0.880 0.910 0.880 RG 0.5 w 52.00 400.50 m 560.00 400.50 l S
+0.260 0.610 0.380 rg 55 390.50 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 387.50 Tm (Some product claims conflict across public pages. The FAQ says trading is executed independently and) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 374.80 Tm (SoraSignals does not need exchange API keys. A public Pro-plan description also says "automated execution.") Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 362.10 Tm (The distinction between alerts, webhooks, and actual trade execution needs a consistent explanation.) Tj ET
+0.260 0.610 0.380 rg 55 347.90 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 344.90 Tm (Venue counts vary by page and capture date. The FAQ describes more than 20 CEXs plus more than 10 DEXs,) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 332.20 Tm (while another product page says 19+ CEX and DEX venues. These figures may reflect different updates, but a) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 319.50 Tm (visitor cannot tell which one is current.) Tj ET
+0.260 0.610 0.380 rg 55 305.30 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 302.30 Tm ("Live" and "sample" examples are mixed in the same public content. Searchable product text includes both a) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 289.60 Tm ("Sample Scanner" label and live-feed language with changing refresh intervals. Each chart and opportunity) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 276.90 Tm (example should make its source and timestamp unmistakable.) Tj ET
+0.260 0.610 0.380 rg 55 262.70 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 259.70 Tm (The public copy relies on specialist terms. Phrases such as "institutional-grade," "fee-enriched math," and) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 247.00 Tm ("cointegrated pairs" can make it harder for a new visitor to understand what happens after opening the) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 234.30 Tm (product.) Tj ET
+0.260 0.610 0.380 rg 55 220.10 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 217.10 Tm (The first-use experience could not be verified here. The text view of the homepage exposed FAQ content but) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 204.40 Tm (not a complete interactive product flow. A browser review is needed to judge whether a new visitor can reach) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 191.70 Tm (sign-up, inspect an opportunity, and understand the next step.) Tj ET
+0.830 0.880 0.840 RG 0.6 w 52.00 45.00 m 560.00 45.00 l S
+0.450 0.520 0.470 rg BT /F1 8.3 Tf 1 0 0 1 52.00 31.00 Tm (Public page review - checked 14 Dec 2026) Tj ET
+0.320 0.470 0.370 rg BT /F2 8.3 Tf 1 0 0 1 532.00 31.00 Tm (1 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4708 >>
+stream
+0.160 0.510 0.310 rg 52 768 30 4 re f
+0.320 0.470 0.370 rg BT /F2 8.5 Tf 1 0 0 1 52.00 754.00 Tm (SORASIGNALS  /  WEBSITE REVIEW) Tj ET
+0.100 0.220 0.150 rg BT /F2 20 Tf 1 0 0 1 52.00 744.00 Tm (What to improve first) Tj ET
+0.380 0.450 0.400 rg BT /F1 9.5 Tf 1 0 0 1 52.00 721.00 Tm (Ranked by trust, clarity, and the new-user decision path) Tj ET
+0.830 0.880 0.840 RG 0.7 w 52.00 699.00 m 560.00 699.00 l S
+0.160 0.480 0.290 rg BT /F2 13.4 Tf 1 0 0 1 52.00 679.00 Tm (Top five improvements, ranked) Tj ET
+0.880 0.910 0.880 RG 0.5 w 52.00 668.00 m 560.00 668.00 l S
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 655.00 Tm (1. Reconcile the product and execution claims. State in one place whether SoraSignals only calculates and) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 642.30 Tm (sends alerts or can also place orders. This resolves the biggest trust question raised by the "no API keys") Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 629.60 Tm (explanation and the "automated execution" plan copy.) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 612.40 Tm (2. Give the first visit a plain-language product explanation and one primary action. Explain "buy here, sell there,) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 599.70 Tm (then subtract costs" before technical labels. Guide the visitor from the sample scanner to a single, clearly) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 587.00 Tm (named free-start action.) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 569.80 Tm (3. Label every data state consistently. Mark live, illustrative, and historical/backtest views separately, with a) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 557.10 Tm (visible timestamp and a short explanation of refresh and quote age. This lets a trader judge whether a figure) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 544.40 Tm (is current enough to investigate.) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 527.20 Tm (4. Publish one source of truth for venues, networks, and plan features. Use the same current counts and) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 514.50 Tm (feature names across the FAQ, pricing pages, scanner, and articles. Add a last-updated date to the coverage) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 501.80 Tm (summary.) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 484.60 Tm (5. Run a focused first-use and responsive review. Test a new account, route search, opportunity detail, and) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 471.90 Tm (the plan handoff on phone and desktop. Check keyboard access, loading states, empty results, and page speed;) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 52.00 459.20 Tm (those areas were not verifiable in this review.) Tj ET
+0.160 0.480 0.290 rg BT /F2 13.4 Tf 1 0 0 1 52.00 440.00 Tm (Evidence notes) Tj ET
+0.880 0.910 0.880 RG 0.5 w 52.00 429.00 m 560.00 429.00 l S
+0.180 0.250 0.200 rg BT /F1 9.7 Tf 1 0 0 1 52.00 416.00 Tm (Plan names and public product statements can change. The page references above were consulted on the review) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.7 Tf 1 0 0 1 52.00 402.80 Tm (date, and the recommendations favor clearer claims, more transparent sample/live labeling, and a measurable) Tj ET
+0.180 0.250 0.200 rg BT /F1 9.7 Tf 1 0 0 1 52.00 389.60 Tm (new-user path. The price and venue details should be rechecked against the live site before submission.) Tj ET
+0.160 0.480 0.290 rg BT /F2 13.4 Tf 1 0 0 1 52.00 370.40 Tm (Sources consulted) Tj ET
+0.880 0.910 0.880 RG 0.5 w 52.00 359.40 m 560.00 359.40 l S
+0.260 0.610 0.380 rg 55 349.40 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 346.40 Tm (sorasignals.com/ - Homepage and FAQ) Tj ET
+0.260 0.610 0.380 rg 55 332.20 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 329.20 Tm (sorasignals.com/pricing/ - Public plan descriptions) Tj ET
+0.260 0.610 0.380 rg 55 315.00 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 312.00 Tm (sorasignals.com/proofs - Product, venue, and execution claims) Tj ET
+0.260 0.610 0.380 rg 55 297.80 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 294.80 Tm (sorasignals.com/blog/how-to-scan-for-crypto-arbitrage-opportunities/ - Scanning guide) Tj ET
+0.260 0.610 0.380 rg 55 280.60 3 3 re f
+0.180 0.250 0.200 rg BT /F1 9.6 Tf 1 0 0 1 68.00 277.60 Tm (sorasignals.com/blog/crypto-arbitrage-risks/ - Risk guide) Tj ET
+0.830 0.880 0.840 RG 0.6 w 52.00 45.00 m 560.00 45.00 l S
+0.450 0.520 0.470 rg BT /F1 8.3 Tf 1 0 0 1 52.00 31.00 Tm (Public page review - checked 14 Dec 2026) Tj ET
+0.320 0.470 0.370 rg BT /F2 8.3 Tf 1 0 0 1 532.00 31.00 Tm (2 / 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Title (SoraSignals website review) /Author (SoraSignals Assignment Review) /Subject (Public website review) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000026 00000 n 
+0000000075 00000 n 
+0000000138 00000 n 
+0000000235 00000 n 
+0000000337 00000 n 
+0000000473 00000 n 
+0000006799 00000 n 
+0000006935 00000 n 
+0000011695 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R /Info 9 0 R >>
+startxref
+11825
+%%EOF

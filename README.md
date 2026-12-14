@@ -1,1 +1,53 @@
-# sorasignals-redesign
+# SoraSignals landing page
+
+An original, responsive landing page for the SoraSignals hiring assignment, with a small Node API that feeds its interactive scanner demo.
+
+## Project structure
+
+```text
+frontend/                  Landing page, styles, browser interactions, shared sample data
+  assets/                  Original SVG brand mark
+  shared/                  Sample opportunities consumed by the frontend and backend
+backend/                   Node.js HTTP API and local static-file server
+  src/server.js            HTTP server and secure static-file handling
+  src/routes.js            Health, summary, opportunities, detail, and demo-alert routes
+scripts/build-site.mjs     Copies the browser app into the static Site output
+site/                      Site hosting manifest and generated dist/ output
+docs/implementation-plan.md Requirement breakdown and integration notes
+docs/website-review.md     Editable source for the website review
+output/pdf/                Assignment review PDF
+```
+
+## Run locally
+
+Requires Node.js 18 or newer. There are no third-party package dependencies.
+
+```bash
+npm start
+```
+
+Open `http://127.0.0.1:3000`. For automatic server restarts while editing, run `npm run dev`.
+
+## API
+
+- `GET /api/health` — confirms the demo API is available.
+- `GET /api/summary` — returns counts for the sample dataset.
+- `GET /api/opportunities?search=SOL&route=cex-dex&sort=spread` — filters and sorts sample opportunities.
+- `GET /api/opportunities/:id` — returns a sample opportunity and its illustrative fee assumptions.
+- `POST /api/alerts` — validates and temporarily holds a demo alert preference in server memory.
+
+Every response is demonstration data. The backend does not connect to exchange APIs, use credentials, place orders, or send notifications. The frontend uses its bundled sample data if the API is unavailable, which keeps the static landing page functional after deployment.
+
+## Build the static landing page
+
+```bash
+npm run build:site
+```
+
+The output is written to `site/dist/` for static hosting. The assignment website is the frontend; the local sample API is included to show a clear frontend/backend structure and can be hosted separately if a live API is needed later.
+
+## Assignment coverage
+
+The landing page includes the product explanation, CEX and DEX sample opportunity stream, search, route filters, sorting, detail context, order-book depth, a fee calculator, networks, watchlists, demo alert preferences, themes, pricing, referrals/community, learning resources, and FAQ. Sample values are identified as illustrative throughout.
+
+The public-site review is delivered in `output/pdf/SoraSignals_Website_Review.pdf`; its editable source is `docs/website-review.md`.
