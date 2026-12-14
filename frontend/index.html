@@ -31,6 +31,7 @@
         </button>
         <div class="nav-links" id="nav-links">
           <a href="#opportunities">Opportunities</a>
+          <a href="#sorapilot">SoraPilot</a>
           <a href="#how-it-works">How it works</a>
           <a href="#plans">Plans</a>
           <a href="#resources">Resources</a>
@@ -156,6 +157,36 @@
         </div>
       </section>
 
+      <section class="section pilot-section" id="sorapilot">
+        <div class="container pilot-grid">
+          <div class="pilot-copy">
+            <p class="eyebrow">Natural-language discovery</p>
+            <h2>Ask SoraPilot<br><span>about a route.</span></h2>
+            <p>The official product now presents SoraPilot as a conversational way to explore spreads. This local preview answers from the same illustrative routes shown above; it does not use an AI model or live market data.</p>
+            <div class="pilot-points"><span>Compare same-asset routes</span><span>See sample net estimates</span><span>Check fee assumptions</span></div>
+            <a class="text-link" href="https://sorasignals.com/proofs" target="_blank" rel="noopener noreferrer">See SoraPilot on the official site</a>
+          </div>
+          <div class="pilot-card">
+            <div class="pilot-card-head"><div class="pilot-avatar" aria-hidden="true">S</div><div><strong>SoraPilot</strong><span>Local sample assistant</span></div><span class="demo-pill">Preview</span></div>
+            <div class="pilot-transcript" id="pilot-transcript" aria-live="polite" aria-relevant="additions">
+              <div class="pilot-message pilot-user">Compare sample SOL routes and show the top net spread.</div>
+              <div class="pilot-message pilot-assistant" id="pilot-initial-response"><strong>Sample route comparison</strong><span>Use a prompt below to compare illustrative opportunities, depth, and fee assumptions.</span></div>
+            </div>
+            <div class="pilot-presets" aria-label="Example prompts">
+              <button type="button" class="pilot-preset" data-pilot-prompt="Compare SOL routes">Compare SOL routes</button>
+              <button type="button" class="pilot-preset" data-pilot-prompt="Show CEX to DEX routes">CEX to DEX</button>
+              <button type="button" class="pilot-preset" data-pilot-prompt="Explain the fee assumptions">Explain fees</button>
+            </div>
+            <form class="pilot-form" id="pilot-form">
+              <label class="sr-only" for="pilot-input">Ask about sample opportunities</label>
+              <input id="pilot-input" name="question" type="text" maxlength="180" placeholder="Ask about sample routes" autocomplete="off" required>
+              <button class="button button-green button-small" type="submit">Ask</button>
+            </form>
+            <p class="pilot-disclaimer">Illustrative responses only. No AI request, live scan, or trading action occurs.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="section detail-section" id="detail">
         <div class="container detail-grid">
           <div class="detail-copy">
@@ -249,7 +280,7 @@
           <div class="section-heading heading-row"><div><p class="eyebrow">Built around the whole workflow</p><h2>More signal. Less guesswork.</h2></div><p class="section-intro">Explore the supporting tools that help traders keep context around each route and decide what deserves a closer look.</p></div>
           <div class="tools-grid">
             <article class="tool-card tool-card-large"><div class="tool-visual watchlist-visual"><div class="watch-mini-head"><span>Saved routes</span><span class="mini-count">03</span></div><div class="watch-mini-row"><b>SOL</b><span>KuCoin / Raydium</span><strong>+0.62%</strong></div><div class="watch-mini-row"><b>ETH</b><span>OKX / Uniswap</span><strong>+0.38%</strong></div><div class="watch-mini-row"><b>XRP</b><span>Gate.io / PancakeSwap</span><strong>+0.29%</strong></div></div><div><span class="tool-kicker">Keep an eye on what matters</span><h3>Watchlists &amp; alerts</h3><p>Save routes, set alert preferences, and follow opportunities through Telegram and other supported notification channels.</p><button class="text-button" id="open-alerts-2" type="button">Preview alert settings</button></div></article>
-            <article class="tool-card"><div class="tool-visual community-visual"><div class="community-bubble bubble-one">CEX vs DEX</div><div class="community-bubble bubble-two">Net after fees?</div><div class="community-avatar">S</div><div class="community-avatar avatar-two">A</div><div class="community-avatar avatar-three">R</div><span class="community-caption">A place to compare notes</span></div><div><span class="tool-kicker">Learn with other traders</span><h3>Community &amp; referrals</h3><p>Find community features and referral opportunities through the SoraSignals platform.</p><a class="text-button" href="https://sorasignals.com/" target="_blank" rel="noopener noreferrer">Explore the platform</a></div></article>
+            <article class="tool-card"><div class="tool-visual community-visual"><div class="community-bubble bubble-one">CEX vs DEX</div><div class="community-bubble bubble-two">Net after fees?</div><div class="community-avatar">S</div><div class="community-avatar avatar-two">A</div><div class="community-avatar avatar-three">R</div><span class="community-caption">A place to compare notes</span></div><div><span class="tool-kicker">Learn with other traders</span><h3>Community &amp; rewards</h3><p>Explore referral rewards, trade-proof promotions, and affiliate options on the official platform. Current terms may change.</p><a class="text-button" href="https://sorasignals.com/proofs" target="_blank" rel="noopener noreferrer">View current programs</a></div></article>
             <article class="tool-card"><div class="tool-visual history-visual"><div class="history-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="history-legend"><span>Spread history</span><span>Research notes</span></div></div><div><span class="tool-kicker">Build market context</span><h3>History &amp; learning</h3><p>Review spread history and read educational material on arbitrage, fees, liquidity, and trading risks.</p><a class="text-button" href="#resources">Browse learning resources</a></div></article>
           </div>
         </div>
@@ -281,7 +312,8 @@
         <div class="container faq-grid">
           <div><p class="eyebrow">Frequently asked</p><h2>Clear answers<br><span>before you start.</span></h2><p>More about how signals, sample content, and route costs fit together.</p><a class="text-link" href="https://sorasignals.com/" target="_blank" rel="noopener noreferrer">Read the official FAQ</a></div>
           <div class="faq-list">
-            <details open><summary>What does SoraSignals help me see?<span aria-hidden="true"></span></summary><p>Public product descriptions describe cross-exchange CEX and DEX opportunity scanning, fee-aware net estimates, liquidity context, a profitability calculator, and alerts.</p></details>
+            <details open><summary>What does SoraSignals help me see?<span aria-hidden="true"></span></summary><p>Public product descriptions include cross-exchange CEX and DEX opportunity scanning, fee-aware net estimates, liquidity context, a profitability calculator, alerts, and the SoraPilot conversational discovery tool.</p></details>
+            <details><summary>Are SoraPilot answers live in this preview?<span aria-hidden="true"></span></summary><p>No. This chat-style preview filters the illustrative sample dataset in your browser. It does not call an AI model, a SoraSignals service, or an exchange feed.</p></details>
             <details><summary>Are the values on this page live?<span aria-hidden="true"></span></summary><p>No. The opportunity rows, chart, and calculator are illustrative sample data created for this landing page. They are not connected to an exchange or a SoraSignals market feed.</p></details>
             <details><summary>Does SoraSignals trade for me?<span aria-hidden="true"></span></summary><p>The public FAQ describes SoraSignals as an informational and analytical tool that does not need your exchange API keys or funds. You execute any trades yourself through your own accounts.</p></details>
             <details><summary>Why can a positive price gap still lose money?<span aria-hidden="true"></span></summary><p>Trading and transfer fees, gas, slippage, route availability, timing, and order-book depth can reduce or erase a quoted spread. A displayed estimate is not a guarantee that an order will fill at that price.</p></details>
@@ -307,13 +339,18 @@
       <form method="dialog"><button class="dialog-close" aria-label="Close dialog">×</button></form>
       <div class="dialog-icon" aria-hidden="true"><span></span><i></i></div>
       <p class="eyebrow">Local demo</p><h2 id="alert-title">Your alert preferences</h2>
-      <p class="dialog-copy">This preview does not connect to Telegram or send alerts. Use the sample controls to see how an alert setting could look.</p>
+      <p class="dialog-copy">Choose sample channels to preview a preference. This page does not connect to Telegram, email, or webhooks and will not deliver an alert.</p>
       <label class="dialog-select-label" for="alert-threshold">Notify me when a sample net spread reaches</label>
       <select id="alert-threshold"><option value="0.25">0.25% or higher</option><option value="0.50">0.50% or higher</option><option value="1.00">1.00% or higher</option></select>
-      <label class="dialog-check"><input id="alert-telegram" type="checkbox" checked><span>Telegram alert preference</span></label>
+      <div class="dialog-channels" role="group" aria-label="Sample alert channels">
+        <label class="dialog-check"><input id="alert-telegram" type="checkbox" checked><span>Telegram</span></label>
+        <label class="dialog-check"><input id="alert-email" type="checkbox"><span>Email</span></label>
+        <label class="dialog-check"><input id="alert-webhook" type="checkbox"><span>Webhook</span></label>
+      </div>
       <button class="button button-green dialog-save" id="save-alert" type="button">Save on this device</button>
       <p class="dialog-status" id="alert-status" aria-live="polite">Demo settings stay in your browser only.</p>
     </dialog>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>
+
