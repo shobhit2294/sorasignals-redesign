@@ -146,6 +146,7 @@ html[data-theme="dark"] .demo-pill { border-color: #425c48; background: #263e2d;
 .note-top { top: 25px; right: -3px; }
 .note-bottom { bottom: 30px; left: -13px; }
 .note-icon { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 9px; background: #eff3fc; color: #5572b7; font-size: 14px; font-weight: 700; }
+.note-icon svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; }
 .note-icon-green { background: var(--green-pale); color: var(--green-dark); }
 .floating-note strong, .floating-note small { display: block; line-height: 1.35; }
 .floating-note strong { font-size: 14px; }
@@ -741,6 +742,9 @@ html[data-theme="dark"] .tool-visual { background: #24362b; }
 .hero .signal-card .signal-card-foot { color: #718076; }
 .hero .signal-card .signal-metrics strong { color: #192a23; }
 .hero .signal-card:hover { animation-play-state: paused; transform: translateY(-3px); }
+.hero .floating-note { border-color: #dce8dd; background: #fbfdfa; color: #192a23; box-shadow: 0 13px 30px rgba(3, 17, 8, .2); }
+.hero .floating-note strong { color: #192a23; }
+.hero .floating-note small { color: #68786e; }
 .hero-art-caption { color: rgba(232, 243, 231, .72); }
 .hero .hero-bottom { border-color: rgba(238, 247, 237, .16); color: #b8cbbb; }
 .hero .hero-bottom-items { color: #e4eee4; }
