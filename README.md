@@ -53,4 +53,10 @@ The landing page includes the product explanation, CEX and DEX sample opportunit
 
 The public-site review is delivered in `output/pdf/SoraSignals_Website_Review.pdf`; its editable source is `docs/website-review.md`.
 
+## Public submission links
+
+- Live landing-page preview: [SoraSignals redesign](https://sorasignals-signal-landing-shobhit.shobhit-mish-2146.chatgpt.site)
+- Public source repository: [shobhit2294/sorasignals-redesign](https://github.com/shobhit2294/sorasignals-redesign)
+- Website review: [two-page PDF](https://github.com/shobhit2294/sorasignals-redesign/blob/main/output/pdf/SoraSignals_Website_Review.pdf)
+
 
