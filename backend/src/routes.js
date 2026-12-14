@@ -95,15 +95,24 @@ export async function handleApi(request, response, url) {
     try {
       const body = await readJsonBody(request);
       const threshold = Number(body.threshold);
-      if (![0.25, 0.5, 1].includes(threshold) || typeof body.telegram !== "boolean") {
-        sendJson(response, 400, { error: "Choose a supported threshold and a Telegram preference." });
+      const supportedChannels = new Set(["telegram", "email", "webhook"]);
+      const channels = Array.isArray(body.channels)
+        ? [...new Set(body.channels)]
+        : typeof body.telegram === "boolean" ? (body.telegram ? ["telegram"] : []) : null;
+      if (![0.25, 0.5, 1].includes(threshold)
+        || !Array.isArray(channels)
+        || channels.length === 0
+        || channels.length > supportedChannels.size
+        || channels.some(channel => !supportedChannels.has(channel))) {
+        sendJson(response, 400, { error: "Choose a supported threshold and at least one sample alert channel." });
         return;
       }
       alertSequence += 1;
       const alert = {
         id: `sample-${alertSequence}`,
         threshold,
-        telegram: body.telegram,
+        channels,
+        telegram: channels.includes("telegram"),
         createdAt: new Date().toISOString(),
         delivery: "disabled in demo"
       };
@@ -121,4 +130,5 @@ export async function handleApi(request, response, url) {
 export function methodNotAllowed(response) {
   sendJson(response, 405, { error: "Method not allowed." });
 }
+
 
